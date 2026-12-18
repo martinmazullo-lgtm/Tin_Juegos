@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Portal de Juegos</title>
+  <link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+  <div class="hub-app">
+    <header class="hub-header">
+      <div class="hub-brand">
+        <h1 class="hub-title">Arcade Hub</h1>
+        <p class="hub-subtitle">Burako · Batalla Naval · Truco Ultimate · Chinchón</p>
+      </div>
+      <button id="hub-back-btn" class="hub-btn hub-btn--ghost hidden" type="button">
+        ← Volver al menú
+      </button>
+    </header>
+
+    <main id="hub-catalog" class="hub-catalog" aria-label="Catálogo de juegos"></main>
+
+    <section id="hub-stage" class="hub-stage hidden" aria-label="Área de juego">
+      <div id="hub-frame-host" class="hub-frame-host"></div>
+    </section>
+  </div>
+
+  <script src="./app.js" defer></script>
+</body>
+</html>
